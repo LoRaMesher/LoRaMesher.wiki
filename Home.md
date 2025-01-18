@@ -15,11 +15,11 @@ LoRaChat is a middleware for an advanced network service on top of LoRaMesher. L
 
 * Monitoring and Query
 Services in the Internet that obtain information about LoRaMesher nodes.
-[git repository](https://github.com/gitJackG/Cross-Network-LoRaMesher).
+Usage information and source is in this [git repository](https://github.com/gitJackG/Cross-Network-LoRaMesher).
 
 * Traceroute
 
 An experimental Traceroute tool to evaluate the effect of routing metrics of LoRaMesher.
-[git repository](https://github.com/marcelca02/LoRaMesher_Protocol_Evaluation).
+Source is in this [git repository](https://github.com/marcelca02/LoRaMesher_Protocol_Evaluation).
 
 
