@@ -3,7 +3,8 @@
 
 
 ## Projects that use LoRaMesher
-* LoRa mesh network monitor
+
+### LoRa mesh network monitor
 
 In the LoRa mesh network monitor, LoRaMesher nodes send periodically monitoring data about their status. The data is collected by MQTT. The visualization on a Web site in Internet shows the network topology. Clicking on any device provides more detailed information.
 The extension of the LoRaMesher library that implements the monitoring application can be found in this [git repository](https://github.com/llorenc/LoRaChatRT).
