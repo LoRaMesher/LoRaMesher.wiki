@@ -14,6 +14,7 @@ The University of Catalonia (UPC) in Barcelona runs a [demonstrator](https://dsg
 LoRaChat is a middleware for an advanced network service on top of LoRaMesher. LoRaChat is the layer that enables to run several applications on a LoRaMesher node. With LoRaChat, messages are routed to the specific application that is its destination. Applications can communicate bidirectionally both within the LoRa mesh network and, over MQTT, with applications in the Internet. LoRaChat is available in this [git repository](https://github.com/Jaimi5/LoRaChat). 
 
 * Monitoring and Query
+
 Services in the Internet that obtain information about LoRaMesher nodes.
 Usage information and source is in this [git repository](https://github.com/gitJackG/Cross-Network-LoRaMesher).
 
